@@ -1,8 +1,8 @@
 # TROPICAL ISLAND GP
 
-[![make.fun](https://make.fun/badge/competitions/best-racing-game-20261202-2000.svg)](https://make.fun/competitions/best-racing-game-20261202-2000)
-[![rank](https://make.fun/badge/RieryBuild/makefun-best-racing-game-20261202-2000-r2/rank.svg)](https://make.fun/competitions/best-racing-game-20261202-2000)
-[![reward](https://make.fun/badge/RieryBuild/makefun-best-racing-game-20261202-2000-r2/reward.svg)](https://make.fun/competitions/best-racing-game-20261202-2000)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/RieryBuild/makefun-best-racing-game-20261202-2000-r2/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/RieryBuild/makefun-best-racing-game-20261202-2000-r2/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 A top-down 2D canvas racer around a tropical island. Eight cars, three laps, one lagoon loop — and a beach shortcut that is only faster when the tide is out.
 
